@@ -1,4 +1,4 @@
-# Isla Backend Test
+# Isla Parser
 
 ## Overview
 
@@ -55,6 +55,6 @@ tests/
 ### Scalability and Future Extensions
 
 - The parser currently handles one message at a time; it could be extended to support batch processing or streaming without changing the extraction logic
-- The mock database interface (`save`) could be replaced with a real repository (e.g. PostgreSQL via Prisma) by only changing `infrastructure/mockDb.ts`
+- The mock database interface (`save`) could be replaced with a real repository (e.g. PostgreSQL via Prisma or Drizzle) by only changing `infrastructure/mockDb.ts`
 - Additional segments (e.g. insurance, allergies) could be extracted by extending `extractPatientData` without touching the parser or API
 - The API could be extended with authentication middleware, rate limiting, and request validation (e.g. zod) at the presentation layer without affecting business logic
