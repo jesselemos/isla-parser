@@ -1,0 +1,30 @@
+{
+  "name": "isla-parser",
+  "version": "1.0.0",
+  "description": "Isla Parser is a TypeScript-based project designed to parse and process data efficiently. It provides a robust framework for handling various data formats and structures, making it an essential tool for developers working with complex data sets.",
+  "main": "index.js",
+  "scripts": {
+    "dev": "ts-node src/presentation/api/server.ts",
+    "test": "jest",
+    "test:unit": "jest tests/unit",
+    "test:integration": "jest tests/integration"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/jest": "^30.0.0",
+    "@types/node": "^25.5.2",
+    "@types/supertest": "^7.2.0",
+    "jest": "^30.3.0",
+    "supertest": "^7.2.2",
+    "ts-jest": "^29.4.9",
+    "ts-node": "^10.9.2",
+    "typescript": "^6.0.2"
+  }
+}
